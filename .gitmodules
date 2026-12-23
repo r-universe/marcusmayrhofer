@@ -7,4 +7,4 @@
 	url = https://github.com/cran/ShapleyOutlier
 [submodule "robustmatrix"]
 	path = robustmatrix
-	url = https://github.com/cran/robustmatrix
+	url = https://github.com/marcusmayrhofer/robustmatrix
